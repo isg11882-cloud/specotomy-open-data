@@ -1,0 +1,50 @@
+{
+  "name": "airline-powerbank-rules",
+  "title": "Power bank rules by airline and country",
+  "description": "Power bank carry-on rules read from the official pages of 16 airlines and 4 aviation authorities (Korea, Japan, Hong Kong, Singapore, Taiwan, Vietnam, Thailand, US). Text values are in Korean: 금지 = prohibited, 조건부 = conditional, 불가 = not accepted even with approval, 자료없음 = not stated in the source.",
+  "homepage": "https://specotomy.com/ko/power-bank/airline-carry-on",
+  "version": "2026-11-15",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    { "title": "Specotomy", "path": "https://specotomy.com", "role": "author" }
+  ],
+  "resources": [
+    {
+      "name": "airline-powerbank-rules",
+      "path": "data/airline-powerbank-rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "primaryKey": "id",
+        "fields": [
+          { "name": "id", "type": "string" },
+          { "name": "name_ko", "type": "string" },
+          { "name": "name_en", "type": "string" },
+          { "name": "kind", "type": "string", "constraints": { "enum": ["airline", "authority"] } },
+          { "name": "country", "type": "string", "description": "ISO 3166-1 alpha-2" },
+          { "name": "max_count", "type": "string", "description": "Power banks allowed per passenger" },
+          { "name": "wh_free_max", "type": "string", "description": "Max Wh without approval, or 자료없음" },
+          { "name": "wh_approval_max", "type": "string", "description": "Max Wh with airline approval, 불가, or 자료없음" },
+          { "name": "approval_note", "type": "string" },
+          { "name": "inflight_use", "type": "string", "description": "Charging devices from a power bank on board" },
+          { "name": "inflight_charging", "type": "string", "description": "Recharging the power bank on board" },
+          { "name": "overhead_bin", "type": "string", "description": "Storing it in the overhead bin" },
+          { "name": "checked_bag", "type": "string", "description": "Packing it in checked baggage" },
+          { "name": "other_ko", "type": "string" },
+          { "name": "source_title", "type": "string" },
+          { "name": "source_url", "type": "string", "format": "uri" },
+          { "name": "source_date", "type": "string", "description": "Date written in the source, empty if none" },
+          { "name": "checked_at", "type": "date" },
+          { "name": "confidence", "type": "string", "constraints": { "enum": ["high", "mid"] } }
+        ]
+      }
+    }
+  ]
+}
