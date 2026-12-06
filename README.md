@@ -60,6 +60,10 @@
 - 봇 차단 화면이나 robots.txt가 막은 페이지는 우회하지 않았습니다.
 - 틀린 값이나 바뀐 규정을 발견하면 이슈로 알려 주세요. 원문 주소를 같이 적어 주시면 확인한 뒤 고칩니다.
 
+## 라이선스와 원문 저작권
+
+이 저장소의 데이터와 문서는 Specotomy(https://specotomy.com)가 만들었고 CC BY 4.0으로 배포합니다. 전문은 [`LICENSE`](LICENSE)에 있습니다. 표에 적힌 규정은 각 항공사·당국의 공식 안내(`source_url` 열)를 옮긴 것으로, 원래 안내문의 권리는 그 기관에 있습니다. 이 표는 `checked_at` 날짜에 원문이 말한 내용을 기록할 뿐이며 법률·여행 자문이 아닙니다.
+
 ## 인용 예시
 
 > Specotomy, 「항공사·나라별 보조배터리 기내 반입 규정표」(2026-11-15 확인), CC BY 4.0. https://specotomy.com/ko/power-bank/airline-carry-on
@@ -83,3 +87,5 @@ A table of power bank rules from the official pages of 16 airlines and 4 aviatio
 | `자료없음` | The official page does not say. Not guessed |
 
 Column meanings follow the Korean table above: `inflight_use` covers charging devices from a power bank on board, `inflight_charging` covers recharging the power bank itself, `overhead_bin` covers storing it in the overhead bin, and `checked_bag` covers packing it in checked baggage.
+
+Copyright (c) 2026 Specotomy (https://specotomy.com). The data and documentation are licensed under CC BY 4.0; the full text is in [`LICENSE`](LICENSE). The rules are copied from each airline's or authority's official page (`source_url`). Those organizations own their original notices; this repository only records what they said on the `checked_at` date. It is not legal or travel advice.
